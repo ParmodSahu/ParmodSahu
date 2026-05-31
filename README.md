@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 -->
 # Hi, I'm Parmod Sahu   👋
 **AI/ML Engineer in Training | Remote | Chandigarh, India**
+
 I'm learning machine learning and documenting my journey publicly on GitHub.
 ###  Current Focus
 - Machine Learning Fundamentals (Coursera)
