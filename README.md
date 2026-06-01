@@ -38,5 +38,5 @@ I'm learning machine learning and documenting my journey publicly on GitHub.
 - Building: House Price Prediction ML pipeline
 ###  Let's Connect
 - Twitter: [@yourhandle]
-- LinkedIn: [Your Profile]
+- LinkedIn: https://www.linkedin.com/in/parmod-sahu-892471a0/
 - Email: parmod220793@gmail.com
