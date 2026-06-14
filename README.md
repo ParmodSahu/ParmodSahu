@@ -28,9 +28,9 @@ I'm learning machine learning and documenting my journey publicly on GitHub.
 - Phase 4: Production (MLOps, Deployment)
 ###  Projects
 - **ml-learning-2024**: Main learning repository with notebooks and projects
-- *More coming soon...*
+- *More coming soon.
 ###  Tech Stack
-- **Languages**: Python
+- **Languages**: Python 
 - **Libraries**: NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch
 - **Tools**: Jupyter, Git, GitHub
 ###  Latest Learning
