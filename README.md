@@ -2,7 +2,7 @@
 
 **Full-stack developer (TypeScript, Next.js, Node.js), now learning machine learning to build AI features into web apps.**
 
-Chandigarh, India · Open to remote work · [LinkedIn](https://www.linkedin.com/in/parmod-sahu-892471a0/)
+Chandigarh, India · Open to remote work · [LinkedIn](https://www.linkedin.com/in/parmod-sahu-892471a0/) · [parmod22793@gmail.com](mailto:parmod22793@gmail.com)
 
 ## Featured project: [ReDenim](https://github.com/ParmodSahu/redemin)
 
